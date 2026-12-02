@@ -98,22 +98,5 @@ GenAI-Lab/
 
 *The repository structure will be updated as the project implementation progresses.*
 
-## 🎓 Academic Context
-
-**Course:** Deep Learning
-
-**Project Type:** Practical Project
-
-**Institution:** Beni-Suef National University
-
-**Department:** Artificial Intelligence
-
----
-
-## 👩‍💻 Contributors
-
-Developed as part of the Deep Learning practical course.
-
----
 
 ⭐ This repository documents the implementation and exploration of modern Generative AI and LLM-based applications.
