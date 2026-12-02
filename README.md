@@ -96,7 +96,3 @@ GenAI-Lab/
 └── README.md
 ```
 
-*The repository structure will be updated as the project implementation progresses.*
-
-
-⭐ This repository documents the implementation and exploration of modern Generative AI and LLM-based applications.
